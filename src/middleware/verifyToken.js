@@ -6,6 +6,7 @@ export const verifyToken = (req, res, next) => {
   jwt.verify(token, "Khalil", (err, decoded) => {
       if (err) return res.json({ message: "invalid Token", err });
       req.user = decoded
-      next();
+    next();
+    "on testing branch";
   });
 };
