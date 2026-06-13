@@ -9,7 +9,7 @@ const getAllMessages = async (req, res) => {
   let messages = await Message.find({ reciverId: req.user.userId });
   res
     .status(200)
-    .json({ username: req.user.username, message: "success", messages });
+    .json({ username: req.user.username, message: "successfully", messages });
 };
 
 const deleteMessage = async (req, res) => {
