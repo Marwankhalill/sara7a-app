@@ -2,7 +2,7 @@ import { Message } from "../../../database/models/message.model.js";
 import jwt from "jsonwebtoken";
 const addMessage = async (req, res) => {
   let addMessage = await Message.insertMany(req.body);
-  res.status(201).json({ message: "success", addMessage });
+  res.status(201).json({ message: "successfully", addMessage });
 };
 
 const getAllMessages = async (req, res) => {
