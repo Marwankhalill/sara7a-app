@@ -11,7 +11,7 @@ const getAllMessages = async (req, res) => {
     .status(200)
     .json({ username: req.user.username, message: "successfully", messages });
 };
-
+  
 const deleteMessage = async (req, res) => {
   let message = await Message.findByIdAndDelete(req.params.id, req.body);
   if (!message) return res.status(404).json({ message: "message not found" });
